@@ -44,7 +44,7 @@ Se lo ignori, dopo una ventina di minuti se ne va. La ricompensa va nella borsa,
 **Il rifugio**
 - Lo scegli tu, dentro un posto vero del gioco: casa, negozio, garage.
 - È una zona sicura: lì gli zombie non entrano e se un'orda ti segue fin lì si disperde.
-- Ha un armadietto che resta anche se muori. Ci dormi, ma solo se intorno non c'è nessuno.
+- Vari oggetti per arredare, baule fornello e banco da lavoro per vari impieghi. Ci dormi, ma solo se intorno non c'è nessuno.
 - Anche il bagagliaio della tua auto può diventare un deposito.
 
 **Gli eventi**
