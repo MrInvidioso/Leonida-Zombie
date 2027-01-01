@@ -4,14 +4,183 @@
 
 <a id="italiano"></a>
 
-**Una mod survival a zombie per GTA VI su PC (VODKA e altri porting).** Versione **2.0.0**.
+**Una mod survival a zombie per GTA VI su PC (Vodka Continued, Tequila, Suspect e altri porting).** Versione **2.3.0**.
 Fatta da RavnVarg. All'inizio era solo per me, poi l'ho passata a qualche amico e adesso eccola qua.
 
 Leonida è caduta. I pedoni sono diventati zombie, i negozi sono da saccheggiare e la notte è meglio non stare in giro. Non c'è una storia da finire: si sopravvive finché si può. Quando muori, ricominci da capo. Il baule del rifugio però resta.
 
 ---
 
-## Novità della 2.0.0
+## Novità della 2.3.0
+
+**Adesso c'è un launcher.** Lo scarichi una volta e da lì in poi gli aggiornamenti li prende lui. In gioco: un armadio coi vestiti veri, un posto in più in comunità e un po' di cose che mi avete fatto notare.
+
+### Il launcher
+- **Niente più zip a ogni versione.** Apri il launcher: se è uscita una versione nuova la scarica da questa pagina, controlla che il file sia intero e la mette. Si aggiorna anche da solo.
+- Trova i tuoi porting, e di ognuno ti dice se la mod c'è, se è vecchia o se è a posto. Scegli tu dove metterla.
+- **Borsa, rifugio, gente e cane restano come sono.** Se hai i salvataggi in un altro porting ti chiede se copiarli.
+- **Ripara** rimette a posto i file, **Togli la mod** la leva. Senza internet installa lo stesso la versione che ha già dentro.
+- Italiano se Windows è in italiano, altrimenti inglese. Si cambia con un clic.
+
+### L'armadio e i vestiti
+- In **Arreda il rifugio → Salotto** c'è l'**armadio**, in 7 modelli.
+- In giro puoi trovare dei **Vestiti**. Sono rari: soprattutto nei negozi, a volte nei bagagliai, quasi mai addosso agli zombie. Ogni tanto te li regala la tua gente.
+- Li porti all'armadio e **ognuno diventa un pezzo a caso**: una maglia, dei pantaloni, delle scarpe o un cappello. Da uomo se giochi con Jason, da donna con Lucia.
+- Quando lo apri, **scorri i pezzi e te li vedi addosso subito**. Con `A` scegli e resti lì a cambiare il resto, con `Y` rimetti tutti i tuoi vestiti di sempre, con `B` chiudi. Con `D-pad` sinistra e destra giri il personaggio.
+- L'ho provato con Jason. Con Lucia ancora no: se qualcosa non torna, dimmelo.
+
+### Casse portatili
+- **12 modelli**, anche più grandi. Mentre la posi premi `X` e scegli la tua.
+- Il segno sulla mappa adesso è un **baule rosso**, e compare solo quando apri la mappa. Niente più icone in giro per lo schermo.
+
+### Comunità
+- **Fino a 6 persone** invece di 5, e le **guardie possono essere due**: una per lato del cancello. Se hai due cancelli ne tengono uno a testa. Se di fianco al cancello c'è qualcosa in mezzo si mettono davanti. Si riposano una alla volta e non sparano tutte e due allo stesso zombie.
+
+### Rifugio
+- **Il frigo acceso recupera 5 volte più in fretta.** Prima andava così piano che la roba andava a male lo stesso. Da spento è come prima: il cibo scade, ma molto più lentamente che fuori.
+- **Il generatore riparte da solo** quando si era fermato per mancanza di corrente e torna il sole o la benzina. Se l'hai spento tu, resta spento.
+- **Il raccoglitore di pioggia si riempie davvero**: una bottiglia ogni 3 minuti circa di pioggia, fino a 4. Prima era sempre vuoto. Il contadino te ne lascia due, se ha altra acqua.
+
+### Profilo criminale
+Con la mod accesa Jason e Lucia sono sempre al livello **Professionista**, per tutti. Nella 2.2.0 l'avevo tolto, adesso è una scelta: dover rifare i livelli in mezzo agli zombie non aveva senso.
+
+> **Questo tocca il salvataggio della storia.** Il livello resta anche quando spegni la mod. Se nella storia vuoi tenerti il tuo, usa un salvataggio a parte per la mod.
+
+> La mod è provata su VODKA, Vodka Continued e Tequila, sia classica sia **nativa**. Su Suspect il launcher la mette, ma non l'ho ancora provata in gioco. Sugli altri porting dovrebbe andare, perché si appoggia a VISE: dimmi com'è andata.
+
+> Durante le missioni della storia tieni la mod spenta: i personaggi della missione potrebbero diventare zombie.
+
+<details>
+<summary>Novità della 2.2.0</summary>
+
+**Hanno trovato il tuo rifugio.** Ogni tanto qualcuno si ferma davanti al cancello, e non sempre vuole fare amicizia. In più c'è un'officina per la tua auto, e adesso le botte lasciano il segno.
+
+### Gente al cancello
+Mentre sei al rifugio, ogni tanto senti dei motori. Arrivano **in auto, dalla strada davanti al cancello, da 4 a 10 persone**. Cosa vogliono lo scopri solo parlandoci:
+
+| Tipo | Cosa succede |
+|---|---|
+| **Scambio** | Cercano una cosa e te ne danno un'altra. Ci stai o no, e se ne vanno. |
+| **Truffa** | Uguale allo scambio. Uguale uguale. Poi ti fregano. |
+| **Rapina** | Pistole puntate: o gli dai la borsa o rifiuti. |
+| **Chiedono aiuto** | Gli serve roba e non hanno niente da darti. Se li aiuti, può darsi che un giorno tornino con un regalo. |
+
+- **Con chi parlare lo vedi subito**: quello giusto ha scritto sopra la testa **Parla con lui**. Non serve uscire: puoi parlarci **dal cancello, anche chiuso**.
+- **Se apri il cancello, i tuoi escono armati e si schierano davanti.** Fa scena, e non solo: se siete quasi pari di numero, chi è venuto a rapinarti può spaventarsi e andarsene.
+- **Se lo tieni chiuso** nessuno si schiera. Ma se rifiuti una rapina, sparano di sicuro.
+- **Se si spara**, i tuoi mollano tutto ed escono ad aiutarti, anche a cancello chiuso. Non vi prendono di mira tutti insieme: un po' su di te, un po' su di loro. Chi dei tuoi viene ferito si ritira.
+- **È finita quando nessuno spara più da 5 secondi.** Chi è ancora in piedi scappa. Se perquisisci un corpo e lo svuoti, sparisce.
+- **Se muori lì, ti derubano**: da 4 a 6 oggetti a caso presi da baule, frigo e casse. Singoli, non le pile intere. Quando torni in piedi vedi l'elenco.
+- **Se li ignori** per 4 minuti si stufano. Chi voleva scambiare se ne va, chi voleva rapinarti spara.
+- Zombie, finché c'è gente al cancello, alla larga: un guaio alla volta.
+- **Non capita spesso**: la prima visita dopo 20-35 minuti al rifugio, poi una ogni 50-90. E solo se hai almeno una persona in comunità.
+
+### L'officina
+In **Arreda il rifugio** c'è una categoria nuova: **Officina**.
+- **La tettoia è un posto auto vero.** Parcheggi sotto, scendi, e l'auto resta lì: la ritrovi anche quando riapri il gioco. La puoi mettere anche fuori dal cancello. Se riparti da zero col gioco, il colore può cambiare: quello non riesco a salvarlo.
+- **Quattro lavori**, dal banco officina o dal cofano: rimetti a nuovo, ripara il motore, cambia le gomme, monta le **grate ai vetri**. Il pannello ti fa vedere com'è messa l'auto. I materiali li prende da borsa e depositi.
+- **Con le grate gli zombie non ti toccano**, finché tengono. Poi cedono, e conviene essere già partiti.
+- **La cisterna**: ci versi le taniche (25 litri l'una, fino a 250) e fai il pieno con l'auto parcheggiata vicino. Ci pescano anche il generatore e il tuttofare. Sei modelli tra cui scegliere.
+- Sollevatore, compressore, gomme e armadio attrezzi sono arredo: fanno solo bella figura.
+
+### Ferite
+- **Sanguini.** Un morso o uno sparo possono lasciarti un graffio, che si chiude da solo in 3 minuti, o un'**emorragia**, che da sola non si ferma. Perdi vita, lasci gocce per terra, ti sporchi i vestiti e gli zombie ti notano da più lontano. **Una benda toglie un livello**, il kit medico o il medico della comunità li tolgono tutti.
+- **La gamba rotta.** Se cadi da più di 4 metri e mezzo rischi di romperti una gamba, oltre i 7 è sicuro: zoppichi e non corri. Con la **stecca** (al banco: 1 rottame, 2 stracci, 1 nastro) guarisci in 4 minuti, senza ce ne vogliono 12.
+
+### Comunità
+- **Quando torni al rifugio sono già lì**, ognuno al suo posto. Prima comparivano uno alla volta dopo che eri sceso dall'auto.
+- **Non gli puoi più sparare per sbaglio.** Con un'arma in mano miri e spari sempre, anche se ti passano davanti: loro, il cane e il mercante non si fanno niente.
+- Il **cuoco** sta davanti al fornello, non più dietro. Lasciagli un metro libero.
+- Il **medico** ti cura davvero: prima diceva di sì e la vita non saliva.
+- La **guardia** non finisce più dentro al cancello e non resta con la pistola abbassata.
+- Attorno al fuoco non si siedono più per aria.
+- I **regali** sono più rari: ognuno te ne fa uno ogni 3-5 ore di gioco.
+
+### Tasti PlayStation
+Se colleghi un **DualSense** o un **DualShock**, la mod lo riconosce e ti mostra croce, cerchio, quadrato, triangolo, L1 e R1. Se passi da Steam o da DS4Windows il pad si finge un Xbox: in quel caso scegli **PlayStation** dal menu, alla voce **Tasti del pad a schermo**. Il pulsante che il gioco disegna da solo sopra le cose resta quello del tuo porting.
+
+### Sistemato
+- Il sangue sugli zombie: si mette prima su quelli vicini, così dovresti vederne di più.
+- Nella 2.1.0 mi era scappata dentro una riga della mia copia personale, che teneva Jason e Lucia al livello "Professionista". L'ho tolta: scusate.
+- Meno avvisi a schermo, e i tasti in fondo ai pannelli non vengono più tagliati.
+
+</details>
+
+<details>
+<summary>Novità della 2.1.0</summary>
+
+**La versione della gente.** Zombie rifatti da capo, un'infezione che ti cambia la partita e un rifugio con dentro una comunità che lavora, cucina, spara e ogni tanto ti nasconde un morso.
+
+### Zombie nuovi, e perché li preferisco a quelli di prima
+Fino alla 2.0.0 usavo gli zombie "Street Trash", quelli già pronti nel gioco. Facevano scena, ma erano pochi e dopo dieci minuti li avevi visti tutti: stesse facce, stessi costumi, ovunque. Li ho tolti.
+
+- **Adesso è la gente di Leonida.** Medici, pompieri, cuochi, guardie, operai, turisti, motociclisti, cacciatori, contadini, evasi: 57 persone diverse, scelte in base a dove sei. In palude trovi gente di palude, in centro gli impiegati. In più, tre su dieci sono proprio il passante che c'era lì un attimo prima, con i suoi vestiti.
+- **A pezzi per davvero.** A qualcuno manca un braccio, a qualcuno la testa è mezza spappolata.
+- **Fradici di sangue.** Tutti, sempre, con ferite e sporco che cambiano da uno all'altro.
+- **Non camminano tutti uguale.** C'è chi zoppica di destra, chi di sinistra, chi è stordito, chi si muove a scatti come un posseduto. Cinque versi nuovi.
+- **Le zone si ripuliscono.** Ogni isolato ha i suoi: vie vuote, vie con qualcuno, gruppetti vicino ai negozi. Chi uccidi non torna per 12-20 minuti.
+
+### L'infezione, livello per livello
+I colpi degli zombie possono infettarti. Poi sale da sola: circa mezz'ora per arrivare in fondo, la metà più lenta al rifugio. Ogni altro colpo aggiunge il 4%.
+
+| Infezione | Cosa succede |
+|---|---|
+| 0-30% | Sei infetto, ma non te ne accorgi quasi. |
+| 30-60% | Gli zombie ti notano da metà distanza. Ogni tanto senti un verso alle spalle, e non c'è nessuno. |
+| 60-85% | **Ti ignorano**: per loro sei quasi uno di loro. Basta non scattare, non sparare, non fare a pugni e non essere in auto. In cambio hai più fame, vedi zombie che non esistono e i tuoi al rifugio non ti parlano. |
+| 85-100% | A mani nude picchi il triplo. Però lo schermo si arrossa e la vita cala. |
+| 100% | **Ti trasformi.** Hai 60 secondi da zombie: zoppichi, niente armi, niente auto. |
+
+- **In quei 60 secondi ti puoi salvare.** Serve un antidoto: in borsa, nel baule, nel bagagliaio o in una cassa. Lo raggiungi, lo bevi e torni umano, conciato male e col 40% di infezione.
+- **Se non ce la fai muori, e il tuo cadavere resta in giro.** Sei tu, coi tuoi vestiti, da zombie, con la tua borsa addosso. C'è un teschio sulla mappa: se rivuoi la roba, vai ad abbatterti.
+- Orde e covi ti attaccano comunque. Gli antidolorifici tolgono il 5%, l'antidoto azzera tutto.
+
+### La comunità
+- **La crei tu, salvando la gente.** Negli incarichi "Salva il sopravvissuto" arrivi in tempo, lo liberi, e lui può chiederti di venire con te. Se accetti ti raggiunge al rifugio e ci resta a vivere. Se rifiuti, ti lascia la sua roba e va per la sua strada.
+- **Fino a 5 persone** al rifugio, e **ognuno ha un mestiere**. Ci parli con `Y` e glielo dai:
+  - **Contadino**: semina, innaffia e raccoglie.
+  - **Cuoco**: cucina con quello che c'è in frigo e nel baule.
+  - **Guardia**: sta fuori dal cancello, mira e spara agli zombie. Apre e richiude da sola, e quando è stanca va a riposarsi dieci minuti al fuoco.
+  - **Medico**: cura chi è ferito, te compreso.
+  - **Tuttofare**: tiene acceso il generatore e, se ha un kit, rimette in piedi la tua auto distrutta.
+- **Li vedi lavorare**, con gli attrezzi in mano: annaffiatoio, rastrello, spatola, martello, scopa.
+- **Mangiano e hanno un morale.** Una finestrella vicino al rifugio ti dice cibo, morale, chi fa cosa, chi è ferito e cosa manca all'orto. Se li lasci senza cibo e col morale a terra, qualcuno se ne va.
+- **Ogni tanto hanno qualcosa per te**: circa una volta ogni quarto d'ora, se sono in cinque. Se non lo prendi subito te lo tengono da parte e continuano a lavorare.
+- **Le tue casse le rispettano.** Possono prenderci quello che serve per ultimo, ma quello che posano va in frigo o nel baule.
+
+### Le spedizioni
+Mandi uno di loro fuori a cercare **cibo, cure o materiali**. Esce dal cancello a piedi e sta via 20-30 minuti, e intanto il suo lavoro resta scoperto. Circa due volte su tre torna con la roba. Le altre torna ferito o a mani vuote, e di notte va peggio.
+
+### Il morso nascosto
+A volte chi torna è stato morso, e **non te lo dice**. Nessun avviso. Fa discorsi strani, poi zoppica, poi gli altri cominciano a parlarne. Puoi chiedergli di farti vedere, dargli un antidoto o mandarlo via. Se non te ne accorgi, **una notte si trasforma dentro al rifugio**.
+
+### L'orto
+Quattro vasche con la terra vera. Pianti **pomodori, patate e carote**, che crescono davanti ai tuoi occhi in 50-70 minuti. Vanno innaffiate, anche con l'acqua sporca; se sono all'aperto ci pensa la pioggia. Senz'acqua muoiono. Due ricette nuove: **minestra** e **patate al forno**.
+
+### Il rifugio va difeso
+- **Niente più zona sicura.** Vicino non ne nascono, ma ogni tanto qualcuno arriva fino al cancello. Servono muri (fino a 20), cancello e guardia.
+- **Salotto e giardino:** orologio a pendolo, pianoforte, fontana con l'acqua, panchine, piante, fiori e luci da giardino che vanno col generatore. Si arreda fino a 35 metri.
+- **La vasca per gli uccelli.** Di giorno arrivano due o tre uccellini, fanno il bagno, bevono e volano via. Molto di rado ti lasciano una bustina di semi. Non servono a niente di più, e va bene così.
+- Il rifugio si carica molto più in fretta, e il focolare resta acceso.
+
+### Il resto
+- **Butta è su `R3`**, non più su `View`: prima si apriva la mappa del gioco. Nella cassa un colpetto butta e tenendolo premuto riprendi la cassa. Da tastiera non cambia niente.
+- Più sole e meno pioggia.
+- Meno scritte a schermo.
+- Il menu è più corto: infezione, colpi che rallentano, rifornimenti e rallentatore a borsa aperta sono sempre accesi.
+- Tolto il compagno (Lucia o Jason): al suo posto adesso c'è la comunità.
+
+### L'installer
+- Riconosce anche **Tequila** e **Suspect** (Classic e Native), oltre a Vodka Continued e a tutti gli altri porting di VISE.
+- Se ne hai più di uno **scegli tu dove installare**, o li fa tutti. Se non trova il tuo, gli dai la cartella.
+- Se in un altro porting hai già i salvataggi della mod, **ti chiede se copiarli**: borsa, rifugio, gente, orto e cane ti seguono. Gli originali restano dove sono.
+- Dentro c'è **VISE 1.2.1**. Se ne hai uno più nuovo non lo tocca.
+- **Aggiorni sopra qualunque versione vecchia** e ritrovi tutto.
+
+</details>
+
+<details>
+<summary>Novità della 2.0.0</summary>
 
 - **Chi salvi viene a vivere con te.** Quando liberi un sopravvissuto può chiederti di venire al rifugio. Ce ne stanno fino a **3**: girano per casa, ci parli con `Y` e ogni 20-35 minuti hanno qualcosa da darti. Hanno sempre lo stesso aspetto. Se ti stufi li mandi via con `X`. Con la zona sicura accesa sono intoccabili; se la spegni, gli zombie possono ucciderli davvero.
 - **Serata intorno al fuoco.** Di notte, se hai messo il focolare o il braciere, loro e il cane si siedono in cerchio e chiacchierano. Con `Y` ti siedi anche tu, a qualunque ora, e ti alzi appena muovi la levetta. Con loro accanto ti riposi 3 volte più in fretta. Con gli zombie addosso si alzano, e sotto la pioggia si resta in casa (a meno che il fuoco sia sotto il gazebo).
@@ -27,11 +196,9 @@ Leonida è caduta. I pedoni sono diventati zombie, i negozi sono da saccheggiare
 - **Niente più notte fissa.** Riaccendere la mod riportava l'orologio alla prima volta che l'avevi accesa. Adesso l'ora va avanti, e se la accendi al buio la prima volta parti dalle 7:30.
 - **I salvataggi restano.** Aggiorni sopra qualunque versione vecchia e ritrovi tutto.
 
-> La mod è provata su VODKA e su Vodka Continued. Sugli altri porting dovrebbe andare, perché si appoggia a VISE, ma non l'ho provata: dimmi com'è andata.
+</details>
 
-> Durante le missioni della storia tieni la mod spenta: i personaggi della missione potrebbero diventare zombie.
-
-<details open>
+<details>
 <summary>Novità della 1.9.0</summary>
 
 - **Il cibo scade.** Lo stufato dura 30 minuti, il pasto completo 45, gli snack 3 ore, contati solo a mod accesa. Una barretta ti dice quanto gli resta. Quando finisce diventa **cibo avariato**: non si mangia, si butta.
@@ -210,11 +377,12 @@ Leonida è caduta. I pedoni sono diventati zombie, i negozi sono da saccheggiare
 ## Cosa c'è dentro
 
 **Gli zombie**
-- Zombie veri e propri, non pedoni truccati.
+- È la gente di Leonida, trasformata: 57 persone diverse più i passanti veri, coi loro vestiti. Insanguinati, e a qualcuno manca un braccio o mezza testa.
 - Quanti ne vuoi in giro lo scegli nel menu: 10, 20, 35 o 60 insieme. Lo superano solo le orde e il covo di un incarico.
 - Ognuno ha il suo passo: c'è chi si trascina, chi cammina e chi corre. Poi ci sono i corazzati, che incassano parecchio, e gli urlatori: quando ti vedono chiamano gli altri.
 - Ti sentono quando spari o fai rumore. Di notte ti vedono e ti sentono da più lontano.
-- I loro colpi possono infettarti: tieniti un antidoto.
+- I loro colpi possono infettarti, e l'infezione ha cinque livelli: la tabella è nelle novità della 2.1.0. Tieniti un antidoto.
+- Un morso può farti sanguinare: tieni sempre una benda.
 - Mira alla testa. Chi muore senza un colpo in testa a volte si rialza dopo un po'.
 - I versi sono suoni a parte, non l'audio del gioco, e cambiano con la distanza.
 
@@ -232,7 +400,7 @@ Leonida è caduta. I pedoni sono diventati zombie, i negozi sono da saccheggiare
 - Lo compri dal mercante: 14 razze, 10 mazzette.
 - Ti segue ovunque, anche dentro casa e nel rifugio. Morde gli zombie che ti stanno intorno e quelli che azzanna non si rialzano.
 - Ha la sua barra di vita. Al rifugio mangia dalla **ciotola**, che riempi con le crocchette. In giro serve il kit veterinario (100%).
-- Al rifugio ha la sua cuccia: ci va da solo quando entri nella zona sicura, e lì recupera piano.
+- Al rifugio ha la sua cuccia: ci va da solo quando sei lì e non ci sono zombie vicino ai muri, e recupera piano.
 - In auto lo tieni da parte e quando scendi te lo ritrovi accanto. Se si incastra da qualche parte ti raggiunge da solo.
 - Se muore, lo perdi.
 
@@ -248,55 +416,65 @@ Se lo ignori, dopo una ventina di minuti se ne va. La ricompensa va nella borsa.
 
 **Il rifugio**
 - Lo scegli tu, dove vuoi: casa, negozio, garage o anche all'aperto.
-- È una zona sicura: lì gli zombie non entrano e se un'orda ti segue fin lì si disperde. Se vuoi soffrire, dal menu la spegni.
-- Ci metti il tuo accampamento: baule (resta anche se muori), brandina, tenda, braciere, focolare, legna, cuccia, divano, tavolino, radio, libreria, chitarre, lampade, generatore, raccoglitore di pioggia, frigo, pannello solare, banco da lavoro, fornello, distillatore, ciotola del cane, sacchi di sabbia, gazebo e mobili da giardino, più una recinzione col cancello.
+- Lì vicino gli zombie non nascono, ma ci arrivano: servono muri, cancello e una guardia.
+- Ci metti il tuo accampamento: baule (resta anche se muori), brandina, tenda, braciere, focolare, legna, cuccia, divano, tavolino, radio, libreria, chitarre, lampade, generatore, raccoglitore di pioggia, frigo, pannello solare, banco da lavoro, fornello, distillatore, ciotola del cane, sacchi di sabbia, gazebo, mobili da giardino, orto, fontana, pianoforte, vasca per gli uccelli, officina con tettoia e cisterna, armadio, più una recinzione col cancello.
 - Il cibo cucinato scade: tienilo in **frigo** col generatore acceso. Il generatore si riempie fino al 100% usando le taniche dalla borsa, lì vicino.
-- Chi salvi può venire a stare da te: al massimo 3 persone. La sera, col fuoco, si siedono lì intorno.
-- Una **cassa** invece la posi dove vuoi: `Y` dalla borsa per posarla, `Y` da vicino per aprirla, `R3` (tasto `+`) a cassa aperta per riprenderla.
+- Chi salvi può venire a stare da te: al massimo 6 persone, ognuna col suo mestiere. Le guardie possono essere due. La sera, col fuoco, si siedono lì intorno.
+- Una **cassa** invece la posi dove vuoi: `Y` dalla borsa per posarla, `Y` da vicino per aprirla, `R3` tenuto premuto (tasto `+`) a cassa aperta per riprenderla.
+- I **Vestiti** che trovi li porti all'**armadio**: ognuno diventa un pezzo da indossare.
 - Anche il bagagliaio della tua auto può diventare un deposito.
 
 **Gli eventi**
 - **Rifornimenti**: ogni 35-55 minuti cade una cassa col bottino, segnata sulla mappa. Il botto attira gli zombie.
 - **Orde**: ogni tanto, mentre sei in giro a piedi, un'orda ti trova. Venti secondi di avviso, poi due minuti e mezzo con fino a 15 zombie addosso. Se resisti, tra i corpi c'è roba buona.
 - **Resta immobile**: ogni tanto, al rifugio, qualcosa ti ascolta da fuori. Dieci secondi senza muoverti, o te ne arrivano dieci.
+- **Gente al cancello**: al rifugio, se hai una comunità, ogni tanto arriva qualcuno in auto. Scambio, truffa, rapina o aiuto: lo scopri parlandoci.
 - **Notti più cattive**: gli zombie sono più aggressivi e attenti.
 - **Blackout**: a volte, quando è buio, salta la corrente in tutta la città.
 - **Meteo che cambia**: sole, nuvole, nebbia, pioggia, temporali e, molto di rado, un uragano breve.
 
 **Lingua**
-La sceglie l'installer: italiano se Windows è in italiano, altrimenti inglese. La cambi quando vuoi dal menu (voce "Lingua / Language").
+La sceglie il launcher: italiano se Windows è in italiano, altrimenti inglese. La cambi quando vuoi dal menu (voce "Lingua / Language").
 
 **Pulita quando è spenta**
-La mod parte spenta. Quando la spegni il gioco torna normale: pedoni, traffico, polizia e meteo. Borsa, rifugio, depositi e cane restano salvati per la volta dopo.
+La mod parte spenta. Quando la spegni il gioco torna normale: pedoni, traffico, polizia e meteo. Borsa, rifugio, depositi e cane restano salvati per la volta dopo. Resta anche il livello Professionista.
 
 ---
 
 ## Cosa serve
 
-- GTA VI per PC con un **porting su cui gira VISE**, versione del gioco **1.0.2.1**. La mod è provata su **VODKA** e **Vodka Continued**; sugli altri dovrebbe andare, ma non l'ho provata
-- **VISE 0.9.5** (lo mette l'installer, o ti aggiorna quello che hai)
+- GTA VI per PC con un **porting su cui gira VISE**, versione del gioco **1.0.2.1**. La mod è provata su **VODKA**, **Vodka Continued** e **Tequila**; sugli altri dovrebbe andare, ma non l'ho provata
+- **VISE 1.2.1** (lo mette il launcher, o ti aggiorna quello che hai)
 - Windows 10 o 11 a 64 bit
-- Consiglio il controller. Con la tastiera si fa quasi tutto, e i tasti li puoi cambiare.
+- Consiglio il controller. Con mouse e tastiera si fa tutto lo stesso, e i tasti li puoi cambiare.
 
 ## Installazione (e aggiornamento)
 
 1. Chiudi il gioco.
-2. Avvia `Leonida Zombie by RavnVarg.exe`.
-3. Scegli **1 - Installa / aggiorna** (l'installer parla italiano se Windows è in italiano, altrimenti inglese). L'installer cerca da solo i porting, anche quelli di Americas Launcher. Se ne trova più di uno ti fa scegliere (o li fa tutti). Se non ne trova nessuno, incolli tu la cartella: quella con l'exe con cui giochi, non quella dei dati del gioco.
-4. Fatto. Se VISE manca lo installa con il suo installer ufficiale. Se è vecchio ti chiede se aggiornarlo, se è già a posto lo lascia com'è.
+2. Scarica lo zip dalla release, tira fuori `LeonidaZombie.exe` e mettilo dove vuoi: è il launcher, e ti serve anche per gli aggiornamenti.
+3. Aprilo. Cerca da solo i porting, anche quelli di Americas Launcher. Clicca quello dove vuoi la mod (o più di uno). Se non trova il tuo premi **Aggiungi una cartella**: è quella con l'exe con cui giochi, non quella dei dati del gioco.
+4. Premi **Installa**. Se VISE manca lo mette con il suo installer ufficiale. Se è vecchio ti chiede se aggiornarlo, se è già a posto lo lascia com'è.
 
-**Hai già una versione vecchia?** Fai la stessa cosa: l'installer se ne accorge e aggiorna la mod. I salvataggi non vengono toccati, quindi ritrovi borsa, baule, rifugio, depositi e cane. Se arrivi dalla 1.0 o dalla 1.1.0, per creare e cucinare adesso servono il banco da lavoro e il fornello: li metti da **Arreda il rifugio**. Se arrivi dalla 1.0, quello che avevi nell'armadietto è nel baule.
+**Quando esce una versione nuova** apri il launcher e premi **Aggiorna**. Fine.
+
+**Hai già una versione vecchia, messa con l'installer di prima?** Fai la stessa cosa: il launcher se ne accorge e aggiorna la mod. I salvataggi non vengono toccati, quindi ritrovi borsa, baule, rifugio, depositi e cane. L'exe vecchio lo puoi buttare. Se arrivi dalla 1.0 o dalla 1.1.0, per creare e cucinare adesso servono il banco da lavoro e il fornello: li metti da **Arreda il rifugio**. Se arrivi dalla 1.0, quello che avevi nell'armadietto è nel baule.
+
+> Windows può dire che l'editore è sconosciuto: l'exe non è firmato, perché la firma costa e la mod è gratis. Scaricalo solo da questa pagina.
+
+### Tequila e Suspect
+- **Tequila**: accendi VISE dal suo launcher (**Mods → Installed**), poi apri il mio. Se usi anche la versione nativa, la mod finisce in tutte e due. Ognuna ha i suoi salvataggi della mod.
+- **Suspect**: scegli Classic e fa anche Native, se ce l'hai. Quando Suspect si aggiorna crea una cartella nuova: riapri il launcher, installa lì e fatti copiare i salvataggi.
 
 ### Passare da un porting all'altro
-1. Chiudi il gioco e avvia l'exe.
-2. Scegli **1 - Installa / aggiorna** e poi il porting nuovo.
-3. Alla fine ti chiede se copiare i salvataggi trovati nell'altro: premi `INVIO` e ci pensa lui.
+1. Chiudi il gioco e apri il launcher.
+2. Scegli il porting nuovo e premi **Installa**.
+3. Alla fine ti chiede se copiare i salvataggi trovati nell'altro: di' di sì e ci pensa lui.
 
 A mano: il salvataggio è un file solo, `scripts\.data\leonida_zombie.json`. A gioco chiuso lo copi nello stesso posto del porting nuovo. I salvataggi della storia sono un'altra cosa: quelli li gestisce il porting.
 
-Con lo stesso exe puoi togliere solo la mod, oppure la mod e VISE insieme. Quando togli la mod ti chiede se cancellare anche il salvataggio: se dici di no, lo ritrovi alla prossima installazione.
+Per togliere la mod premi **Togli la mod** nel launcher. Ti chiede se cancellare anche il salvataggio: se dici di no, lo ritrovi alla prossima installazione.
 
-> La mod è più grande di quanto VISE accetta di base, quindi l'installer alza il limite in `vise.ini` (`max_source_bytes = 1048576`). Il vecchio file resta in `vise.ini.leonida-backup`.
+> La mod è più grande di quanto VISE accetta di base, quindi il launcher alza il limite in `vise.ini` (`max_source_bytes = 1048576`). Il vecchio file resta in `vise.ini.leonida-backup`.
 
 ## Comandi
 
@@ -309,11 +487,11 @@ Con lo stesso exe puoi togliere solo la mod, oppure la mod e VISE insieme. Quand
 | Ruota l'oggetto | `X` | `R` |
 | Con la pila in mano: uno in più / posane uno | `RT` / `LT` | `=` / `-` |
 | Usa / mangia / bevi | `Y` | `U` |
-| Butta | `View` | `Canc` |
+| Butta | `R3` | `Canc` |
 | Chiudi la borsa | `B` | `Backspace` |
 | Passa da borsa a baule, banco o fornello | `LB` / `RB` | `Q` / `E` |
 | Saccheggia, parla, apri il baule | `Y` vicino | `E` |
-| Riprendi la cassa (mentre è aperta) | `R3` | `+` |
+| Riprendi la cassa (mentre è aperta) | `R3` tenuto | `+` |
 | Crea al banco, cucina al fornello | `Y` davanti | `E` |
 | Dormi sulla brandina o nella tenda | `Y` vicino | `E` |
 | Generatore, radio, raccoglitore di pioggia | `Y` vicino | `E` |
@@ -321,10 +499,16 @@ Con lo stesso exe puoi togliere solo la mod, oppure la mod e VISE insieme. Quand
 | Riempi la ciotola del cane | `Y` vicino | `E` |
 | Arreda il rifugio | `RB` + `D-pad su` | `Alt + K` |
 | Alza / abbassa il mobile | `LB` + `RB` + `D-pad su / giù` | `+` / `-` |
-| Chiama Lucia / Jason | `D-pad destra` tenuto + `Y` | il tasto della ruota personaggi del gioco |
-| Cambia stile a muro o cancello | `X` mentre posi | `R` |
+| Orto: semina, innaffia, raccogli | `Y` vicino | `E` |
+| Officina (al banco o al cofano) e cisterna | `Y` vicino | `E` |
+| Parla con chi arriva | `Y` vicino o dal cancello | `E` |
+| Prendi i semi dalla vasca degli uccelli | `Y` vicino | `E` |
+| Cambia stile a muro, cancello, cassa o armadio | `X` mentre posi | `R` |
+| Armadio: scegli / tuoi di sempre / chiudi | `A` / `Y` / `B` | `Invio` / `U` / `Backspace` |
 | Apri / chiudi il cancello | `D-pad destra` vicino | `K` |
 | Pannello a schermo | | `Alt + J` |
+
+**Con un pad PlayStation:** `A` croce, `B` cerchio, `X` quadrato, `Y` triangolo, `LB` / `RB` L1 / R1, `LT` / `RT` L2 / R2.
 
 Questi sono i tasti della tastiera classica. Dal menu puoi passare a quelli per TrueKeys o sceglierli tu con **Mappa i tasti**. Se usi anche Kerosene, `F4` apre Kerosene e il menu della mod sta su `Insert`.
 
@@ -332,14 +516,12 @@ Il menu è in VISE: **F4 o Insert → Extensions & Custom Menus → Leonida Zomb
 - accendi o spegni la mod;
 - quanti zombie in giro;
 - se si riaccende da sola quando riapri il gioco;
-- rallentatore a borsa aperta, sì o no;
-- tastiera, mappa dei tasti e combinazione del pad per arredare;
+- tastiera, mappa dei tasti, combinazione del pad per arredare e tasti Xbox o PlayStation a schermo;
 - mostra i comandi e lingua;
-- infezione, rifornimenti dal cielo, compagno e colpi che rallentano, sì o no;
+- finestrella della comunità, sì o no;
 - lascia andare il cane;
 - registra la tua auto;
 - registra o togli il rifugio;
-- rifugio sicuro, sì o no (hardcore);
 - arreda il rifugio (tutti i mobili);
 - ricomincia da zero.
 
@@ -353,21 +535,21 @@ Tutto il resto (orde, notti, blackout, incarichi, velocità degli zombie) è gi�
 
 ### Come si prende il cane
 1. Metti da parte 10 mazzette e tienile in borsa.
-2. Al banco crea un **Razzo segnalatore** e usalo dentro la zona sicura del rifugio. Il mercante arriva a piedi.
+2. Al banco crea un **Razzo segnalatore** e usalo al rifugio. Il mercante arriva a piedi.
 3. Parlaci con `Y` e premi `X`: il cane compare accanto a lui. `D-pad` sinistra e destra cambiano razza, `X` cambia colore.
 4. Premi `A` e ti segue. Se ne hai già uno, quello nuovo prende il suo posto.
 
 ### Cambiare personaggio
-Fallo a mod spenta, poi riaccendila. Borsa, depositi e barre sono gli stessi per Jason e per Lucia. A mod accesa il telefono è spento. Dalla ruota dei personaggi puoi chiamare l'altro protagonista come compagno, se la voce **Compagno** del menu è attiva.
+Fallo a mod spenta, poi riaccendila. Borsa, depositi e barre sono gli stessi per Jason e per Lucia. A mod accesa il telefono è spento.
 
 ## Se qualcosa non va
 
 - **Il menu non si apre**: prova sia `F4` sia `Insert`. VISE funziona solo con il gioco alla 1.0.2.1. Il motivo lo trovi in `vise.log` nella cartella del porting.
-- **Il gioco crasha a caso**: se in `mods\` hai `PedWanted911.asi`, toglilo. Con la 1.0.2.1 fa crashare il gioco (non c'entra con questa mod). L'installer te lo segnala.
+- **Il gioco crasha a caso**: se in `mods\` hai `PedWanted911.asi`, toglilo. Con la 1.0.2.1 fa crashare il gioco (non c'entra con questa mod). Il launcher te lo segnala.
 - **Icone sbagliate o mancanti**: riavvia il gioco. Le immagini restano in memoria finché non lo chiudi.
 - **Non riesco più a creare**: adesso si crea davanti al banco e si cucina davanti al fornello. Mettili da **Arreda il rifugio**.
 - **Non riesco più a cucinare**: è finito il gas. Metti una bombola in borsa e premi `Y` davanti al fornello.
-- **La mod non si carica**: controlla che in `vise.ini` ci sia `max_source_bytes = 1048576`. Il limite della 1.8 (524288) non basta più: l'installer lo alza da solo, ma se copi i file a mano lo devi cambiare tu.
+- **La mod non si carica**: controlla che in `vise.ini` ci sia `max_source_bytes = 1048576`. Il limite della 1.8 (524288) non basta più: il launcher lo alza da solo, ma se copi i file a mano lo devi cambiare tu.
 - **Il cane non arriva**: sali e scendi da un'auto, così riprova subito. Se ancora niente, riavvia il gioco.
 
 ## Note
@@ -380,7 +562,10 @@ Fallo a mod spenta, poi riaccendila. Borsa, depositi e barre sono gli stessi per
 
 - **VISE** di letilav0 (licenza MIT), il motore di script che rende possibile tutto questo: <https://github.com/letilav0/vise>
 - **Immersive Camping** di Zlizz3R (licenza MIT): da lì viene l'idea di arredare con la telecamera libera.
-- Il team di **VODKA**, per il port.
+- I numeri dei vestiti vengono dal catalogo di **Kerosene**, dentro VISE (licenza MIT).
+- La finestra del launcher usa **go-webview2** di Wails (licenza MIT).
+- Tre versi degli zombie partono da suoni di **vilches86**, **DRAGON-STUDIO** e **freesound_community**, modificati da me (Pixabay).
+- I team di **VODKA**, **Vodka Continued**, **Tequila** e **Suspect**, per i port.
 - Rockstar Games, per Leonida. Questa mod non è affiliata né a Rockstar né a Take-Two.
 
 — RavnVarg
@@ -392,12 +577,181 @@ Fallo a mod spenta, poi riaccendila. Borsa, depositi e barre sono gli stessi per
 
 # Leonida Zombie (English)
 
-**A zombie survival mod for GTA VI on PC (VODKA and other ports).** Version **2.0.0**.
+**A zombie survival mod for GTA VI on PC (Vodka Continued, Tequila, Suspect and other ports).** Version **2.3.0**.
 Made by RavnVarg. It started as something just for me, then I gave it to a few friends, and now here it is.
 
 Leonida has fallen. Pedestrians have turned into zombies, the shops are there to be looted and you don't want to be out at night. There's no story to finish: you survive as long as you can. When you die, you start over. Your safehouse chest stays, though.
 
-## What's new in 2.0.0
+## What's new in 2.3.0
+
+**There's a launcher now.** Download it once and from then on it takes care of the updates. In the game: a wardrobe with real clothes, one more spot in your community and a few things you pointed out to me.
+
+### The launcher
+- **No more zip for every version.** Open the launcher: if a new version is out it downloads it from this page, checks the file is complete and installs it. It updates itself too.
+- It finds your ports and tells you, for each one, whether the mod is missing, old or up to date. You choose where to put it.
+- **Your bag, safehouse, people and dog stay as they are.** If you have saves in another port it asks whether to copy them.
+- **Repair** puts the files back in order, **Remove the mod** takes it out. With no internet it can still install the version it carries inside.
+- Italian if Windows is in Italian, English otherwise. You can switch with a click.
+
+### The wardrobe and clothes
+- In **Furnish the safehouse → Living room** there's the **wardrobe**, in 7 models.
+- You can now find **Clothes** around. They're rare: mostly in shops, sometimes in car trunks, almost never on zombies. Now and then your people give you some.
+- Take them to the wardrobe and **each one turns into a random piece**: a top, pants, shoes or a hat. Men's clothes if you're playing as Jason, women's as Lucia.
+- When you open it, **you scroll through the pieces and see them on you right away**. `A` picks one and you stay there to change the rest, `Y` puts all your usual clothes back, `B` closes. `D-pad` left and right turn the character.
+- I've tested it with Jason. Not with Lucia yet: if something's off, let me know.
+
+### Portable crates
+- **12 models**, bigger ones included. Press `X` while placing it and pick yours.
+- The map marker is now a **red chest**, and it only shows up when you open the map. No more icons around the screen.
+
+### Community
+- **Up to 6 people** instead of 5, and you can have **two guards**: one on each side of the gate. If you have two gates they take one each. If something is in the way next to the gate, they stand in front of it. They rest one at a time and don't both shoot the same zombie.
+
+### Safehouse
+- **With the power on, the fridge recovers food 5 times faster.** It was so slow before that things went bad anyway. With the power off it works like before: food spoils, but much slower than outside.
+- **The generator starts again by itself** when it stopped for lack of power and the sun or the fuel comes back. If you turned it off yourself, it stays off.
+- **The rain collector really fills up**: one bottle about every 3 minutes of rain, up to 4. It was always empty before. The farmer leaves two for you, if there's other water.
+
+### Criminal profile
+With the mod on, Jason and Lucia are always at the **Professional** level, for everyone. I had removed it in 2.2.0, now it's a choice: having to grind levels again in the middle of zombies made no sense.
+
+> **This touches your story save.** The level stays even when you turn the mod off. If you want to keep your own in the story, use a separate save for the mod.
+
+> The mod is tested on VODKA, Vodka Continued and Tequila, both classic and **native**. On Suspect the launcher sets it up, but I haven't tried it in the game yet. On the other ports it should work, because it relies on VISE: tell me how it goes.
+
+> Keep the mod off during story missions: mission characters could turn into zombies.
+
+<details>
+<summary>What was new in 2.2.0</summary>
+
+**They found your safehouse.** Now and then somebody pulls up at your gate, and they're not always there to make friends. There's also a workshop for your car, and getting hurt now leaves a mark.
+
+### People at the gate
+While you're at the safehouse, every so often you hear engines. They come **by car, down the road in front of your gate, 4 to 10 of them**. You only find out what they want by talking to them:
+
+| Type | What happens |
+|---|---|
+| **Trade** | They're after one thing and offer another. Take it or leave it, and off they go. |
+| **Scam** | Just like a trade. Exactly like a trade. Then they rip you off. |
+| **Robbery** | Guns pointed at you: hand over the bag or refuse. |
+| **They need help** | They need supplies and have nothing to give. Help them and one day they might come back with a gift. |
+
+- **You can tell who to talk to**: the right one has **Talk to them** written over their head. You don't have to go out: you can talk **from the gate, even with it closed**.
+- **Open the gate and your people come out armed and line up in front of it.** It looks good, and it helps: if the numbers are close, robbers may get scared and leave.
+- **Keep it closed** and nobody lines up. But if you turn down a robbery, they will shoot.
+- **If shooting starts**, your people drop everything and come out to help, even with the gate closed. The raiders don't all aim at you: some go for you, some for them. Any of yours who gets hurt falls back.
+- **It's over when nobody has fired for 5 seconds.** Whoever is still standing runs. Search a body, empty it, and it disappears.
+- **Die there and they rob you**: 4 to 6 random items from your chest, fridge and crates. Single items, not whole stacks. When you're back on your feet you get the list.
+- **Ignore them** for 4 minutes and they get fed up. Traders leave, robbers shoot.
+- Zombies keep away while there are people at the gate: one problem at a time.
+- **It doesn't happen often**: the first visit comes after 20-35 minutes at the safehouse, then one every 50-90. And only if you have at least one person in your community.
+
+### The workshop
+There's a new category in **Furnish the safehouse**: **Workshop**.
+- **The carport is an actual parking spot.** Park under it, get out, and the car stays: it's still there when you reopen the game. You can put it outside the gate too. After restarting the game the color may change: I can't save that one.
+- **Four jobs**, from the workshop bench or the hood: full repair, fix the engine, change the tires, fit **window bars**. The panel shows what shape the car is in. Materials come from your bag and storage.
+- **With the bars on, zombies can't touch you**, as long as they hold. Then they give way, and you'd better be moving already.
+- **The fuel tank**: pour your gas cans in (25 liters each, up to 250) and fill up with the car parked next to it. The generator and the handyman use it too. Six models to choose from.
+- The lift, compressor, tires and tool cabinet are furniture: they're there to look good.
+
+### Wounds
+- **You bleed.** A bite or a gunshot can leave you with a scratch, which closes by itself in 3 minutes, or **heavy bleeding**, which won't stop on its own. You lose health, drip on the ground, get blood on your clothes, and zombies notice you from further away. **One bandage removes one level**, a medkit or your community's medic removes them all.
+- **Broken leg.** Fall more than 4 and a half meters and you may break a leg, over 7 it's certain: you limp and can't run. With a **splint** (at the bench: 1 scrap, 2 rags, 1 tape) you heal in 4 minutes, without one it takes 12.
+
+### Community
+- **When you come back to the safehouse they're already there**, each in their place. They used to pop up one at a time after you got out of the car.
+- **You can't shoot them by mistake anymore.** With a weapon in hand you can always aim and fire, even if they walk in front of you: they, the dog and the merchant don't take any damage.
+- The **cook** stands in front of the stove, no longer behind it. Leave about a meter free.
+- The **medic** really heals you: before, they said yes and your health didn't move.
+- The **guard** no longer ends up inside the gate or stuck with the gun lowered.
+- People around the fire no longer sit in mid-air.
+- **Gifts** are rarer: each person gives you one every 3-5 hours of play.
+
+### PlayStation buttons
+Plug in a **DualSense** or a **DualShock** and the mod recognizes it and shows cross, circle, square, triangle, L1 and R1. Through Steam or DS4Windows the pad pretends to be an Xbox one: in that case pick **PlayStation** from the menu, under **On-screen gamepad buttons**. The button the game itself draws over things stays the one from your port.
+
+### Fixed
+- Blood on zombies: it goes on the closest ones first, so you should see more of it.
+- A line from my own personal copy slipped into 2.1.0, and it kept Jason and Lucia at the "Professional" level. It's gone: sorry about that.
+- Fewer messages on screen, and the buttons at the bottom of the panels are no longer cut off.
+
+</details>
+
+<details>
+<summary>What was new in 2.1.0</summary>
+
+**The people update.** Zombies redone from scratch, an infection that changes the way you play, and a safehouse with a community in it that works, cooks, shoots and now and then hides a bite from you.
+
+### New zombies, and why I like them better than the old ones
+Up to 2.0.0 I was using the "Street Trash" zombies, the ones that come ready-made in the game. They looked good, but there were only a few of them and after ten minutes you'd seen them all: same faces, same costumes, everywhere. They're gone.
+
+- **Now it's the people of Leonida.** Doctors, firefighters, cooks, guards, workers, tourists, bikers, hunters, farmers, escaped convicts: 57 different people, picked by where you are. Swamp folk in the swamp, office workers downtown. On top of that, three out of ten are the very passer-by who was standing there a moment earlier, in their own clothes.
+- **Properly wrecked.** Some are missing an arm, some have half their head smashed in.
+- **Soaked in blood.** All of them, always, with wounds and dirt that change from one to the next.
+- **They don't all walk the same.** Some limp on the right, some on the left, some are dazed, some jerk around like they're possessed. Five new voices.
+- **Areas stay cleared.** Every block has its own: empty streets, streets with a few, small groups near the shops. The ones you kill don't come back for 12-20 minutes.
+
+### The infection, stage by stage
+Zombie hits can infect you. From there it climbs by itself: about half an hour to the end, half as fast at the safehouse. Every further hit adds 4%.
+
+| Infection | What happens |
+|---|---|
+| 0-30% | You're infected, but you hardly notice. |
+| 30-60% | Zombies notice you from half the distance. Now and then you hear a moan behind you, and nobody's there. |
+| 60-85% | **They ignore you**: to them you're nearly one of their own. Just don't sprint, shoot, throw punches or sit in a car. In exchange you get hungrier, you see zombies that don't exist, and your people at the safehouse won't talk to you. |
+| 85-100% | Your bare hands hit three times as hard. But the screen turns red and your health drops. |
+| 100% | **You turn.** You get 60 seconds as a zombie: limping, no weapons, no cars. |
+
+- **You can still save yourself in those 60 seconds.** You need an antidote: in your bag, chest, trunk or a crate. Reach it, drink it and you're human again, in bad shape and 40% infected.
+- **If you don't make it you die, and your corpse stays out there.** It's you, in your clothes, as a zombie, wearing your bag. There's a skull on the map: if you want your stuff back, go and put yourself down.
+- Hordes and nests attack you anyway. Painkillers take off 5%, the antidote clears it all.
+
+### The community
+- **You build it by saving people.** In the "Save the survivor" quests you get there in time, free them, and they may ask to come with you. Say yes and they join you at the safehouse and live there. Say no and they leave you their stuff and go their own way.
+- **Up to 5 people** at the safehouse, and **everyone has a job**. Talk to them with `Y` to assign it:
+  - **Farmer**: sows, waters and harvests.
+  - **Cook**: cooks with what's in the fridge and the chest.
+  - **Guard**: stands outside the gate, aims and shoots zombies. Opens and closes it by themselves, and when tired rests by the fire for ten minutes.
+  - **Medic**: heals the wounded, you included.
+  - **Handyman**: keeps the generator running and, with a repair kit, gets your wrecked car going again.
+- **You see them at work**, tools in hand: watering can, rake, spatula, hammer, broom.
+- **They eat, and they have morale.** A small panel near the safehouse shows food, morale, who does what, who's hurt and what the garden needs. Leave them hungry and miserable and someone will walk out.
+- **Now and then they have something for you**: about once every fifteen minutes with five people. If you don't take it right away they keep it for you and carry on working.
+- **They respect your crates.** They may take what's needed from them as a last resort, but whatever they put away goes into the fridge or the chest.
+
+### Expeditions
+Send one of them out for **food, medicine or materials**. They leave through the gate on foot and are gone for 20-30 minutes, and meanwhile their job is left uncovered. About two times out of three they come back with the goods. The other times they come back hurt or empty-handed, and it's worse at night.
+
+### The hidden bite
+Sometimes whoever comes back has been bitten, and **they don't tell you**. There's no warning. They say odd things, then they start limping, then the others begin to talk. You can ask them to show you, give them an antidote or send them away. If you don't catch it, **one night they turn inside the safehouse**.
+
+### The garden
+Four planters with actual soil. Plant **tomatoes, potatoes and carrots** and watch them grow in 50-70 minutes. They need water, dirty water is fine, and outdoors the rain does it for you. Without water they die. Two new recipes: **vegetable soup** and **baked potatoes**.
+
+### The safehouse needs defending
+- **No more safe zone.** None spawn close by, but now and then some walk up to the gate. You need walls (up to 20), a gate and a guard.
+- **Living room and garden:** grandfather clock, piano, fountain with water, benches, plants, flowers and garden lights that run on the generator. You can furnish up to 35 meters out.
+- **The birdbath.** By day two or three little birds come, bathe, drink and fly off. Very rarely they leave you a packet of seeds. They do nothing more than that, and that's fine.
+- The safehouse loads much faster, and the fire pit stays lit.
+
+### Everything else
+- **Drop is on `R3`**, no longer on `View`, which used to open the game's map. In a crate, a tap drops the item and holding it picks up the crate. Nothing changes on keyboard.
+- More sun, less rain.
+- Fewer messages on screen.
+- A shorter menu: infection, hits that slow you down, supply drops and slow motion with the bag open are always on.
+- The partner (Lucia or Jason) is gone: the community takes their place.
+
+### The installer
+- It also recognizes **Tequila** and **Suspect** (Classic and Native), on top of Vodka Continued and every other port VISE supports.
+- If you have more than one **you choose where to install**, or it does them all. If it can't find yours, you give it the folder.
+- If you already have the mod's saves in another port, **it asks if you want them copied**: bag, safehouse, people, garden and dog come along. The originals stay where they are.
+- **VISE 1.2.1** is inside. If you have a newer one it leaves it alone.
+- **Update over any older version** and you'll find everything.
+
+</details>
+
+<details>
+<summary>What was new in 2.0.0</summary>
 
 - **The people you save move in.** When you free a survivor they may ask to come to your safehouse. Up to **3** can stay: they walk around the place, you talk to them with `Y`, and every 20-35 minutes they have something for you. They always look the same. Tired of them? Send them away with `X`. With the safe zone on they can't be hurt; with it off, zombies can really kill them.
 - **Evening around the fire.** At night, if you've placed the fire pit or the fire barrel, they and the dog sit in a circle and chat. Press `Y` to sit down too, at any hour, and get up as soon as you move the stick. With them around you rest 3 times faster. With zombies nearby they get up, and in the rain everyone stays in (unless the fire is under the gazebo).
@@ -413,11 +767,9 @@ Leonida has fallen. Pedestrians have turned into zombies, the shops are there to
 - **No more endless night.** Turning the mod back on used to reset the clock to the first time you'd turned it on. Now time moves on, and if it's dark the first time you turn it on you start at 7:30.
 - **Your saves stay.** Update over any older version and you'll find everything.
 
-> The mod is tested on VODKA and Vodka Continued. On the other ports it should work, because it relies on VISE, but I haven't tested it: tell me how it goes.
+</details>
 
-> Keep the mod off during story missions: mission characters could turn into zombies.
-
-<details open>
+<details>
 <summary>What was new in 1.9.0</summary>
 
 - **Food goes bad.** Stew lasts 30 minutes, the full meal 45, snacks 3 hours, counted only while the mod is on. A small bar shows how long it has left. When time's up it turns into **spoiled food**: you can't eat it, you throw it away.
@@ -596,11 +948,12 @@ Leonida has fallen. Pedestrians have turned into zombies, the shops are there to
 ## What's inside
 
 **Zombies**
-- Actual zombies, not pedestrians in makeup.
+- They're the people of Leonida, turned: 57 different people plus real passers-by in their own clothes. Bloody, and some are missing an arm or half their head.
 - You choose how many in the menu: 10, 20, 35 or 60 at once. Only hordes and a quest nest go over it.
 - Each one moves its own way: some drag themselves, some walk, some run. Then there are the armored ones, who take a lot of hits, and the screamers: when they spot you, they call the others.
 - They hear you when you shoot or make noise. At night they see and hear you from farther away.
-- Their hits can infect you: keep an antidote around.
+- Their hits can infect you, and the infection has five stages: the table is in the 2.1.0 news above. Keep an antidote around.
+- A bite can make you bleed: always keep a bandage.
 - Aim for the head. Those killed without a headshot sometimes get back up after a while.
 - The moans are separate sounds, not the game's audio, and they change with distance.
 
@@ -618,7 +971,7 @@ Leonida has fallen. Pedestrians have turned into zombies, the shops are there to
 - You buy it from the merchant: 14 breeds, 10 cash bundles.
 - It follows you everywhere, even indoors and in the safehouse. It bites the zombies around you, and the ones it mauls don't get back up.
 - It has its own health bar. At the safehouse it eats from its **bowl**, which you fill with dog food. Out there you need the vet kit (100%).
-- At the safehouse it has its own bed: it goes there by itself when you enter the safe zone, and slowly recovers.
+- At the safehouse it has its own bed: it goes there by itself when you're around and there are no zombies near the walls, and slowly recovers.
 - In a car it's kept aside and when you get out it's next to you. If it gets stuck somewhere it catches up on its own.
 - If it dies, it's gone.
 
@@ -634,53 +987,63 @@ Ignore them and they leave after about twenty minutes. The reward goes into your
 
 **The safehouse**
 - You pick it, wherever you want: a house, a shop, a garage or even outdoors.
-- It's a safe zone: zombies don't get in, and a horde that follows you there scatters. If you like to suffer, turn it off from the menu.
-- You set up your camp there: chest (it stays even if you die), cot, tent, fire barrel, fire pit, firewood, dog bed, sofa, small table, radio, bookcase, guitars, lamps, generator, rain collector, fridge, solar panel, workbench, stove, still, dog bowl, sandbags, a gazebo and garden furniture, plus a fence with a gate.
+- Zombies don't spawn close by, but they do walk up to it: you need walls, a gate and a guard.
+- You set up your camp there: chest (it stays even if you die), cot, tent, fire barrel, fire pit, firewood, dog bed, sofa, small table, radio, bookcase, guitars, lamps, generator, rain collector, fridge, solar panel, workbench, stove, still, dog bowl, sandbags, a gazebo, garden furniture, planters, a fountain, a piano, a birdbath, a workshop with carport and fuel tank, a wardrobe, plus a fence with a gate.
 - Cooked food goes bad: keep it in the **fridge** with the generator on. Fill the generator up to 100% by using jerry cans from your bag next to it.
-- The people you save can come and live with you: 3 at most. In the evening they sit around the fire.
-- A **crate** goes wherever you want: `Y` from the bag to place it, `Y` up close to open it, `R3` (`+` key) while it's open to pick it up.
+- The people you save can come and live with you: 6 at most, each with a job. You can have two guards. In the evening they sit around the fire.
+- A **crate** goes wherever you want: `Y` from the bag to place it, `Y` up close to open it, hold `R3` (`+` key) while it's open to pick it up.
+- Take the **Clothes** you find to the **wardrobe**: each one turns into a piece to wear.
 - Your car's trunk can also become storage.
 
 **Events**
 - **Supply drops**: every 35-55 minutes a crate full of loot comes down, marked on the map. The crash draws zombies in.
 - **Hordes**: now and then, while you're out on foot, a horde finds you. Twenty seconds of warning, then two and a half minutes with up to 15 zombies on you. Survive it and there's good stuff among the bodies.
 - **Stay still**: now and then, at the safehouse, something listens from outside. Ten seconds without moving, or ten of them come for you.
+- **People at the gate**: at the safehouse, if you have a community, somebody drives up now and then. Trade, scam, robbery or a cry for help: you find out by talking.
 - **Meaner nights**: zombies are more aggressive and alert.
 - **Blackouts**: sometimes, when it's dark, the whole city loses power.
 - **Changing weather**: sun, clouds, fog, rain, storms and, very rarely, a short hurricane.
 
 **Language**
-The installer picks it: Italian if Windows is in Italian, otherwise English. You can change it any time from the menu ("Lingua / Language").
+The launcher picks it: Italian if Windows is in Italian, otherwise English. You can change it any time from the menu ("Lingua / Language").
 
 **Clean when it's off**
-The mod starts off. When you turn it off the game goes back to normal: pedestrians, traffic, police and weather. Bag, safehouse, storage and dog are saved for next time.
+The mod starts off. When you turn it off the game goes back to normal: pedestrians, traffic, police and weather. Bag, safehouse, storage and dog are saved for next time. The Professional level stays too.
 
 ## Requirements
 
-- GTA VI for PC on a **port that runs VISE**, game version **1.0.2.1**. The mod is tested on **VODKA** and **Vodka Continued**; on the others it should work, but I haven't tested it
-- **VISE 0.9.5** (the installer adds it, or updates the one you have)
+- GTA VI for PC on a **port that runs VISE**, game version **1.0.2.1**. The mod is tested on **VODKA**, **Vodka Continued** and **Tequila**; on the others it should work, but I haven't tested it
+- **VISE 1.2.1** (the launcher adds it, or updates the one you have)
 - Windows 10 or 11, 64-bit
 - A controller is recommended. You can do almost everything with the keyboard too, and the keys can be changed.
 
 ## Install (and update)
 
 1. Close the game.
-2. Run `Leonida Zombie by RavnVarg.exe`. It speaks Italian if Windows is in Italian, English otherwise.
-3. Choose **1 - Install / update**. The installer finds your ports by itself, Americas Launcher ones included. If it finds more than one it lets you choose (or does them all). If it finds none, paste the folder yourself: the one with the exe you play with, not the one with the game files.
-4. Done. If VISE is missing it installs it with its official installer. If it's old it asks whether to update it, and if it's already fine it leaves it alone.
+2. Download the zip from the release, take `LeonidaZombie.exe` out and put it wherever you like: it's the launcher, and you'll need it for updates too.
+3. Open it. It finds your ports by itself, Americas Launcher ones included. Click the one where you want the mod (or more than one). If yours isn't there press **Add a folder**: it's the one with the exe you play with, not the one with the game files.
+4. Press **Install**. If VISE is missing it installs it with its official installer. If it's old it asks whether to update it, and if it's already fine it leaves it alone.
 
-**Already have an older version?** Do the same thing: the installer notices and updates the mod. Saves aren't touched, so you'll find your bag, chest, safehouse, storage and dog. If you come from 1.0 or 1.1.0, crafting and cooking now need the workbench and the stove: place them from **Furnish the safehouse**. If you come from 1.0, what you had in the locker is now in the chest.
+**When a new version comes out**, open the launcher and press **Update**. That's it.
+
+**Already have an older version, from the previous installer?** Do the same thing: the launcher notices and updates the mod. Saves aren't touched, so you'll find your bag, chest, safehouse, storage and dog. You can delete the old exe. If you come from 1.0 or 1.1.0, crafting and cooking now need the workbench and the stove: place them from **Furnish the safehouse**. If you come from 1.0, what you had in the locker is now in the chest.
+
+> Windows may say the publisher is unknown: the exe isn't signed, because signing costs money and the mod is free. Only download it from this page.
+
+### Tequila and Suspect
+- **Tequila**: turn VISE on in its launcher (**Mods → Installed**), then open mine. If you also use the native version, the mod goes into both. Each one keeps its own mod saves.
+- **Suspect**: pick Classic and it does Native too, if you have it. When Suspect updates it makes a new folder: open the launcher again, install there and let it copy your saves.
 
 ### Moving from one port to another
-1. Close the game and run the exe.
-2. Choose **1 - Install / update**, then the new port.
-3. At the end it asks if you want to copy the saves found in the other one: press `ENTER` and it's done.
+1. Close the game and open the launcher.
+2. Pick the new port and press **Install**.
+3. At the end it asks if you want to copy the saves found in the other one: say yes and it's done.
 
 By hand: the save is a single file, `scripts\.data\leonida_zombie.json`. With the game closed, copy it to the same place in the new port. Story saves are a different thing: the port handles those.
 
-The same exe can remove just the mod, or the mod and VISE together. When removing the mod it asks whether to delete the save too: say no and you'll find it next time you install.
+To remove the mod press **Remove the mod** in the launcher. It asks whether to delete the save too: say no and you'll find it next time you install.
 
-> The mod is bigger than VISE accepts by default, so the installer raises the limit in `vise.ini` (`max_source_bytes = 1048576`). The old file is kept as `vise.ini.leonida-backup`.
+> The mod is bigger than VISE accepts by default, so the launcher raises the limit in `vise.ini` (`max_source_bytes = 1048576`). The old file is kept as `vise.ini.leonida-backup`.
 
 ## Controls
 
@@ -693,11 +1056,11 @@ The same exe can remove just the mod, or the mod and VISE together. When removin
 | Rotate item | `X` | `R` |
 | Holding a stack: one more / place one | `RT` / `LT` | `=` / `-` |
 | Use / eat / drink | `Y` | `U` |
-| Drop | `View` | `Del` |
+| Drop | `R3` | `Del` |
 | Close the bag | `B` | `Backspace` |
 | Switch between bag and chest, bench or stove | `LB` / `RB` | `Q` / `E` |
 | Loot, talk, open the chest | `Y` when close | `E` |
-| Pick up the crate (while it's open) | `R3` | `+` |
+| Pick up the crate (while it's open) | hold `R3` | `+` |
 | Craft at the bench, cook at the stove | `Y` in front of it | `E` |
 | Sleep on the cot or in the tent | `Y` when close | `E` |
 | Generator, radio, rain collector | `Y` when close | `E` |
@@ -705,10 +1068,16 @@ The same exe can remove just the mod, or the mod and VISE together. When removin
 | Fill the dog's bowl | `Y` when close | `E` |
 | Furnish the safehouse | `RB` + `D-pad up` | `Alt + K` |
 | Raise / lower the furniture | `LB` + `RB` + `D-pad up / down` | `+` / `-` |
-| Call Lucia / Jason | hold `D-pad right` + `Y` | the game's character wheel key |
-| Change wall or gate style | `X` while placing | `R` |
+| Garden: sow, water, harvest | `Y` when close | `E` |
+| Workshop (bench or hood) and fuel tank | `Y` when close | `E` |
+| Talk to whoever shows up | `Y` when close or from the gate | `E` |
+| Take the seeds from the birdbath | `Y` when close | `E` |
+| Change wall, gate, crate or wardrobe style | `X` while placing | `R` |
+| Wardrobe: choose / your usual clothes / close | `A` / `Y` / `B` | `Enter` / `U` / `Backspace` |
 | Open / close the gate | `D-pad right` when close | `K` |
 | On-screen panel | | `Alt + J` |
+
+**On a PlayStation pad:** `A` cross, `B` circle, `X` square, `Y` triangle, `LB` / `RB` L1 / R1, `LT` / `RT` L2 / R2.
 
 These are the classic keyboard keys. From the menu you can switch to the TrueKeys ones or pick your own with **Map the keys**. If you also use Kerosene, `F4` opens Kerosene and the mod's menu is on `Insert`.
 
@@ -716,14 +1085,12 @@ The menu is in VISE: **F4 or Insert → Extensions & Custom Menus → Leonida Zo
 - turn the mod on or off;
 - how many zombies around;
 - whether it turns back on by itself when you restart the game;
-- slow motion while the bag is open, on or off;
-- keyboard layout, key map and gamepad combo for furnishing;
+- keyboard, key map, gamepad combo for furnishing, and Xbox or PlayStation buttons on screen;
 - show controls and language;
-- infection, supply drops, partner and hits that slow you down, on or off;
+- community panel, on or off;
 - let go of the dog;
 - register your car;
 - set or remove the safehouse;
-- safe safehouse, yes or no (hardcore);
 - furnish the safehouse (all the furniture);
 - start over.
 
@@ -737,21 +1104,21 @@ Everything else (hordes, nights, blackouts, quests, zombie speeds) is already on
 
 ### Getting a dog
 1. Save up 10 cash bundles and keep them in your bag.
-2. Craft a **Signal flare** at the workbench and use it inside the safehouse's safe zone. The merchant walks over.
+2. Craft a **Signal flare** at the workbench and use it at the safehouse. The merchant walks over.
 3. Talk to him with `Y` and press `X`: the dog appears next to him. `D-pad` left and right change breed, `X` changes the coat.
 4. Press `A` and it follows you. If you already have one, the new dog takes its place.
 
 ### Switching character
-Do it with the mod off, then turn it back on. Bag, storage and bars are shared by Jason and Lucia. With the mod on the phone is off. From the character wheel you can call the other protagonist as a partner, if the menu's **Partner** option is on.
+Do it with the mod off, then turn it back on. Bag, storage and bars are shared by Jason and Lucia. With the mod on the phone is off.
 
 ## Troubleshooting
 
 - **The menu doesn't open**: try both `F4` and `Insert`. VISE only works with the game at 1.0.2.1. The reason is in `vise.log` in the port's folder.
-- **The game crashes randomly**: if you have `PedWanted911.asi` in `mods\`, remove it. With 1.0.2.1 it crashes the game (unrelated to this mod). The installer warns you about it.
+- **The game crashes randomly**: if you have `PedWanted911.asi` in `mods\`, remove it. With 1.0.2.1 it crashes the game (unrelated to this mod). The launcher warns you about it.
 - **Wrong or missing icons**: restart the game. Images stay in memory until you close it.
 - **I can't craft anymore**: you now craft in front of the workbench and cook in front of the stove. Place them from **Furnish the safehouse**.
 - **I can't cook anymore**: you're out of gas. Put a canister in your bag and press `Y` in front of the stove.
-- **The mod doesn't load**: check that `vise.ini` has `max_source_bytes = 1048576`. The 1.8 limit (524288) is no longer enough: the installer raises it by itself, but if you copy the files by hand you have to change it.
+- **The mod doesn't load**: check that `vise.ini` has `max_source_bytes = 1048576`. The 1.8 limit (524288) is no longer enough: the launcher raises it by itself, but if you copy the files by hand you have to change it.
 - **The dog doesn't come**: get in and out of a car so it tries again right away. If still nothing, restart the game.
 
 ## Notes
@@ -764,7 +1131,10 @@ Do it with the mod off, then turn it back on. Bag, storage and bars are shared b
 
 - **VISE** by letilav0 (MIT license), the scripting engine that makes all this possible: <https://github.com/letilav0/vise>
 - **Immersive Camping** by Zlizz3R (MIT license): the idea of furnishing with a free camera comes from there.
-- The **VODKA** team, for the port.
+- The clothes IDs come from the **Kerosene** catalog, inside VISE (MIT license).
+- The launcher window uses **go-webview2** by Wails (MIT license).
+- Three of the zombie sounds start from recordings by **vilches86**, **DRAGON-STUDIO** and **freesound_community**, edited by me (Pixabay).
+- The **VODKA**, **Vodka Continued**, **Tequila** and **Suspect** teams, for the ports.
 - Rockstar Games, for Leonida. This mod is not affiliated with Rockstar or Take-Two.
 
 — RavnVarg
